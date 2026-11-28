@@ -17,11 +17,10 @@ npm install
 npm run dev
 ```
 
-Em outro terminal, inicie a API:
+Em outro terminal, dentro de `task-2/`, inicie a API incluída no projeto:
 
 ```bash
-cd caminho/para/rabbitech-api
-npm start
+npm run api
 ```
 
 A API deve estar disponível em `http://localhost:3001`. O endereço pode ser alterado com
@@ -32,3 +31,7 @@ A API deve estar disponível em `http://localhost:3001`. O endereço pode ser al
 - Tipos compartilhados ficam em `task-2/src/types/`.
 - Componentes visuais ficam em `task-2/src/components/`.
 - Páginas e composição de telas ficam em `task-2/src/pages/`.
+
+A API local está em `task-2/rabbitech-api/` e contém os arquivos JavaScript, JSON e CSV
+fornecidos pela seleção. Ele se comunica com a API
+por HTTP em `http://localhost:3001`.
