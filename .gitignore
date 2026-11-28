@@ -27,8 +27,5 @@ pnpm-debug.log*
 !.vscode/extensions.json
 !.vscode/settings.json
 
-task-2/rabbitech-api/
-task-2/api/
-
 task-2/src/**/*.js
 task-2/src/**/*.jsx
