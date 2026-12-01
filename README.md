@@ -1,6 +1,6 @@
 # Desafio RabbITech
 
-Repositório organizado por etapa do processo seletivo da rabbitech.
+Repositório organizado por etapa do processo seletivo da [rabbitech](https://www.rabbitechjr.com.br/).
 
 ## Tasks
 
